@@ -37,7 +37,7 @@ And that's it! You should have a small and simple lightbox running.
 
 ###Why do it this way? It is loading all the images at full resolution on the page! 
 
-Well, first of all, feel free to fork it and make it better! But I do plan to make it support some other implementations. But my recommendation from a performance perspective is to create a separate HTML page containing only the above gallery code, then load all those images into the page on the user's request (via XMLHttpRequest ... actually surprisingly simple to do without jQuery). See my implementation near the bottom of my personal site at (barrytsmith.com)[http://barrytsmith.com].
+Well, first of all, feel free to fork it and make it better! But I do plan to make it support some other implementations. But my recommendation from a performance perspective is to create a separate HTML page containing only the above gallery code, then load all those images into the main page on the user's request (via XMLHttpRequest ... actually surprisingly simple to do without jQuery). See my implementation near the bottom of my personal site at [barrytsmith.com](http://barrytsmith.com).
 
 This does a few things:
 - Your initial page stays small.
